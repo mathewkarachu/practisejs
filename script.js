@@ -1,4 +1,26 @@
-const styles = "background:blue; padding:4rem; color:red;"
+// console.log("hello");
+/*
+for loops
+used to iterate  given number of times
+
+for(initialization;condition;increment/decrement){
+ code
 
 
-console.log("%cketyha",styles)
+}
+*/
+// 4 inclusive use <=
+
+/* for(let i = 0; i<=4; i++){
+     console.log(i);
+ }*/
+
+
+
+//for ..of
+//used with iterables like arrays or strings
+
+const fruits = ["apples","mangoes","bananas","oranges"];
+for(let fruit of fruits){
+    console.log(fruit);
+}
