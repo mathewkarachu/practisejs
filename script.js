@@ -11,15 +11,35 @@
 /**Math.random
  * generates 0-1(exclusive)
  * specified eg 1-5;
- * Math.floor(Math.random()*(max-min)+1)+min;
+ * Math.floor(Math.random()*(max-min+1))+min;
  * 
  * y 5 ,,, 5 choicess 
  */
-// console.log(Math.floor(Math.random()*(5-1)+1)+1);
+// console.log(Math.floor(Math.random()*(5-1+1))+1);
 
+/** option 1:array method
+ * rock paper scissors
+ */
+// const choices = ["rock","paper","scissors"];
+// //Math.floor(Math.random()*choices.length) - gives the index 0,1,2
+// const computersChoice = choices[Math.floor(Math.random()*choices.length)];
+// console.log(computersChoice);
+/**option 2 :switch method */
 
-
-
+const num = Math.floor(Math.random()*(3-1+1))+1;
+let choice;
+switch (num){
+    case 1:
+        choice = "paper";
+        break;
+    case 2:
+        choice = "scissors";
+        break;
+    case 3:
+        choice = "rock";
+        break;
+}
+console.log(choice);
 // console.log("hello");
 /*
 for loops
