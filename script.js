@@ -1,3 +1,25 @@
+//MATH METHODS
+/**Math.random()
+ * Math.ceil() - round up
+ * Math.floor() -round down
+ * Math.round() -roundoff
+ * Math.pow(num,x)
+ * Math.abs()
+ * Math.sqrt()
+ * Math.cbrt()
+ */
+/**Math.random
+ * generates 0-1(exclusive)
+ * specified eg 1-5;
+ * Math.floor(Math.random()*(max-min)+1)+min;
+ * 
+ * y 5 ,,, 5 choicess 
+ */
+// console.log(Math.floor(Math.random()*(5-1)+1)+1);
+
+
+
+
 // console.log("hello");
 /*
 for loops
@@ -26,10 +48,10 @@ for(initialization;condition;increment/decrement){
 // }
 
 
-const fruits = ["apples","mangoes","bananas","oranges"];
+// const fruits = ["apples","mangoes","bananas","oranges"];
 
-for(let i = 0; i<fruits.length; i++){
-    console.log(fruits[i]);
+// for(let i = 0; i<fruits.length; i++){
+//     console.log(fruits[i]);
 
-}
+// }
 // the above access the length of the fruits array which is 4 ,,we dont put = to sign as index start from zero meaning it reaches 3 and not 4,,the i we use it as index to retrive the array contents
