@@ -1,3 +1,4 @@
+                //------------------------------MATH METHODS-------------------------------------
 //MATH METHODS
 /**Math.random()
  * Math.ceil() - round up
@@ -17,6 +18,8 @@
  */
 // console.log(Math.floor(Math.random()*(5-1+1))+1);
 
+
+//-----------GENERATING RANDOMWORDS----------------
 /** option 1:array method
  * rock paper scissors
  */
@@ -41,6 +44,10 @@
 // }
 // console.log(choice);
 // console.log("hello");
+
+
+                    //-------------------------------FOR LOOPS--------------------------
+
 /*
 for loops
 used to iterate  given number of times
@@ -58,7 +65,7 @@ for(initialization;condition;increment/decrement){
  }*/
 
 
-
+//---------for..of----------
 //for ..of
 //used with iterables like arrays or strings
 
@@ -90,7 +97,74 @@ const person = {
     ]
 
 }
+                            //--------------------------ITERATING OBJECTS---------------------------------
+/**
+ *              ----for....in-----
+ * used to iterate objects
+ */
+// TO GET KEYS
+/*for(const prop in person){
+    console.log(prop);
+}
+OUTPUT: 
+name
+age
+city
+class
+contact*/
 
+//  TO  GET THE VALUES
+/*for(const key in person){
+    console.log(person[key]);
+}
+console.log(key);
+
+output:
+karachu
+18
+Thika
+pp1
+[
+  { type: 'home', street: 'Thika', tel: '098737788' },
+  { type: 'work', street: 'Nairobi', tel: '9303033333' }
+]
+*/
+
+// using for...of and Object.values();
+
+/*for(const value of Object.values(person)){
+    console.log(value);
+}
+
+output :
+karachu
+18
+Thika
+pp1
+[
+  { type: 'home', street: 'Thika', tel: '098737788' },
+  { type: 'work', street: 'Nairobi', tel: '9303033333' }
+]
+*/
+
+
+// -----Objects.values(x) and .forEach()-------
+/*Object.values(person).forEach(value => {
+    console.log(value);
+})
+output:
+karachu
+18
+Thika
+pp1
+[
+  { type: 'home', street: 'Thika', tel: '098737788' },
+  { type: 'work', street: 'Nairobi', tel: '9303033333' }
+]
+*/
+
+
+// ---------------------------------------findIndex()-------------------------------------
 
 /** .findIndex()
  *  .findIndex(item => item.x ==== "y");
@@ -101,6 +175,8 @@ const person = {
  */ 
 // console.log(person.contact[person.contact.findIndex(item=> item.type === "work")].type) - logs work
 
+
+// -------------------------------------------JSON-------------------------------------
 /**
  * WORKING WIH JSON
  * JSON.stringify() - JavascriptObject to JSON string
