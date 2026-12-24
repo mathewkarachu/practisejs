@@ -162,7 +162,33 @@ pp1
   { type: 'work', street: 'Nairobi', tel: '9303033333' }
 ]
 */
+//-----using Object.entries() to get key and values---------
 
+/*Object.entries(person).forEach(entry => {
+    console.log(entry);
+})
+
+output:
+[ 'name', 'karachu' ]
+[ 'age', 18 ]
+[ 'city', 'Thika' ]
+[ 'class', 'pp1' ]
+[
+  'contact',
+  [
+    { type: 'home', street: 'Thika', tel: '098737788' },
+    { type: 'work', street: 'Nairobi', tel: '9303033333' }
+  ]
+]
+  */
+
+
+ /*
+ for(entry of Object.entries(person)){
+    console.log(entry);
+ }
+    this give same result as above
+*/
 
 // ---------------------------------------findIndex()-------------------------------------
 
