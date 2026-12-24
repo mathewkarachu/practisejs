@@ -86,23 +86,23 @@ for(initialization;condition;increment/decrement){
 
 
 
-const person = {
-    name:"karachu",
-    age:18,
-    city:"Thika",
-    class:"pp1",
-    contact:[
-       {type:"home", street:"Thika", tel:"098737788"},
-       {type:"work", street:"Nairobi", tel:"9303033333"}
-    ]
+// const person = {
+//     name:"karachu",
+//     age:18,
+//     city:"Thika",
+//     class:"pp1",
+//     contact:[
+//        {type:"home", street:"Thika", tel:"098737788"},
+//        {type:"work", street:"Nairobi", tel:"9303033333"}
+//     ]
 
-}
+// }
                             //--------------------------ITERATING OBJECTS---------------------------------
 /**
  *              ----for....in-----
  * used to iterate objects
  */
-// TO GET KEYS
+// TO GET KEYS4
 /*for(const prop in person){
     console.log(prop);
 }
