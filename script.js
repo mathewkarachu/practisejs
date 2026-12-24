@@ -26,20 +26,20 @@
 // console.log(computersChoice);
 /**option 2 :switch method */
 
-const num = Math.floor(Math.random()*(3-1+1))+1;
-let choice;
-switch (num){
-    case 1:
-        choice = "paper";
-        break;
-    case 2:
-        choice = "scissors";
-        break;
-    case 3:
-        choice = "rock";
-        break;
-}
-console.log(choice);
+// const num = Math.floor(Math.random()*(3-1+1))+1;
+// let choice;
+// switch (num){
+//     case 1:
+//         choice = "paper";
+//         break;
+//     case 2:
+//         choice = "scissors";
+//         break;
+//     case 3:
+//         choice = "rock";
+//         break;
+// }
+// console.log(choice);
 // console.log("hello");
 /*
 for loops
@@ -75,3 +75,32 @@ for(initialization;condition;increment/decrement){
 
 // }
 // the above access the length of the fruits array which is 4 ,,we dont put = to sign as index start from zero meaning it reaches 3 and not 4,,the i we use it as index to retrive the array contents
+
+/**
+ * WORKING WIH JSON
+ * JSON.stringify() - JavascriptObject to JSON string
+ * JSON.parse() - JSON string to JO;
+ * 
+ */
+
+
+const person = {
+    name:"karachu",
+    age:18,
+    city:"Thika",
+    class:"pp1",
+    contact:[
+       {type:"home", street:"Thika", tel:"098737788"},
+       {type:"work", street:"Nairobi", tel:"9303033333"}
+    ]
+
+}
+
+
+/**
+ *  .findIndex(item => item.x ==== "y");
+ * person.contact.findIndex(x=> x.type === "home") - returns the index of
+       {type:"home", street:"Thika", tel:"098737788"}, which is 0
+ * 
+ */ 
+console.log(person.contact[person.contact.findIndex(item=> item.type === "work")]);
