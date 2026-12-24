@@ -76,12 +76,7 @@ for(initialization;condition;increment/decrement){
 // }
 // the above access the length of the fruits array which is 4 ,,we dont put = to sign as index start from zero meaning it reaches 3 and not 4,,the i we use it as index to retrive the array contents
 
-/**
- * WORKING WIH JSON
- * JSON.stringify() - JavascriptObject to JSON string
- * JSON.parse() - JSON string to JO;
- * 
- */
+
 
 
 const person = {
@@ -97,10 +92,44 @@ const person = {
 }
 
 
-/**
+/** .findIndex()
  *  .findIndex(item => item.x ==== "y");
  * person.contact.findIndex(x=> x.type === "home") - returns the index of
        {type:"home", street:"Thika", tel:"098737788"}, which is 0
+       console.log(person.contact[person.contact.findIndex(item=> item.type === "work")]); -  logs the  item at 0 index of the array
  * 
  */ 
-console.log(person.contact[person.contact.findIndex(item=> item.type === "work")]);
+// console.log(person.contact[person.contact.findIndex(item=> item.type === "work")].type) - logs work
+
+/**
+ * WORKING WIH JSON
+ * JSON.stringify() - JavascriptObject to JSON string
+ * JSON.parse() - JSON string to JO;
+ * 
+ *  can take three parameter 2 optional - replacer  and spacer
+ * JSON.stringify(variable, replacer, spacer)
+ */
+
+/*const json = JSON.stringify(person);
+
+
+ * console.log(json);
+ * {"name":"karachu","age":18,"city":"Thika","class":"pp1","contact":[{"type":"home","street":"Thika","tel":"098737788"},{"type":"work","street":"Nairobi","tel":"9303033333"}]}
+
+*/
+/* adding a replacer
+const json = JSON.stringify(person, ["name","age","city","class"]);
+console.log(json)
+{"name":"karachu","age":18,"city":"Thika","class":"pp1"}
+*/
+
+
+/*
+const json = JSON.stringify(person,["name","age","class"],2);
+console.log(json);
+{
+  "name": "karachu",
+  "age": 18,
+  "class": "pp1"
+}
+*/
