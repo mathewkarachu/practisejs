@@ -125,6 +125,7 @@ console.log(json)
 
 
 /*
+            ----adding a  spacer -----
 const json = JSON.stringify(person,["name","age","class"],2);
 console.log(json);
 {
@@ -133,3 +134,9 @@ console.log(json);
   "class": "pp1"
 }
 */
+/*const json = JSON.stringify(person,["name","age","class"],2);
+
+const javascriptObj = JSON.parse(json);
+console.log(javascriptObj);
+
+{ name: 'karachu', age: 18, class: 'pp1' }*/
