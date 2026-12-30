@@ -1,9 +1,56 @@
 :root{
-    --bg-color:#ffffff;
+    --bg-color:rgb(255, 255, 255);
     --ft:ui-monospace, 'Cascadia Mono', 'Ubuntu Mono', 'DejaVu Sans Mono', Consolas, 'Courier New', monospace;
 }
 *{
     box-sizing: border-box;
     margin: 0;
     padding:0;
+}
+body {
+    min-height: 70vh; 
+     display: grid;
+  place-items: center; /* Centers vertically AND horizontally at once */
+}
+
+
+.card{
+    
+    margin:auto;
+    text-align: center;
+    background-color: var(--bg-color);
+    font-family: var(--ft);
+    width:18rem ;
+    height:25rem;
+    border:1px solid whitesmoke;
+    border-radius: 8px;
+     /* min-height: 100vh;      Makes body fill the full screen height */
+  display: grid;
+  place-items: center;
+}
+.card .display{
+    font-size: 3rem;
+}
+.card .controls .btn{
+    padding:10px;
+border:none;
+border-radius: 8px;
+width:4rem;
+color:white;
+font-weight: bold;
+font-size: 1rem;
+}
+.reset{
+    background-color:#09a5ee ;
+}
+.start{
+    background-color: rgb(22, 133, 22);
+}
+.stop{
+    background-color: rgb(189, 53, 53);
+}
+.card .controls {
+
+display:flex;
+gap:1rem;
 }
