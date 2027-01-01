@@ -106,3 +106,16 @@ input:checked + .slider {
 input:checked + .slider::before {
   transform: translateX(24px);
 }
+
+dialog {
+  border: none;
+  border-radius: 10px;
+  padding: 20px 25px;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* The dimmed background behind the modal */
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
